@@ -103,27 +103,12 @@ This project presents a **Machine Learning-based approach** to detect Hardware T
 
 ---
 
-## 📂 Project Structure
-project/
-│
-├── dataset/
-├── models/
-├── feature_extraction.py
-├── train_model.py
-├── gui.py
-├── prediction.py
-├── utils.py
-└── README.md
-
-
----
-
 ## 🚀 How to Run
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-username/hardware-trojan-detection.git
-cd hardware-trojan-detection
+git clone https://github.com/0xnu11byte/HT.git
+cd HT
 ```
 
 ### 2. Install Dependencies
